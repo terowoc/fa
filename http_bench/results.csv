@@ -1,0 +1,56 @@
+[http1][GET] running 10 connections for 10 secs @ https://da.test/api
+[2026-02-07 18:44:20][WARN][177047185700] request #1 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:20][WARN][177047185700] request #1 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:20][WARN][177047185700] request #1 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:20][WARN][177047185700] request #1 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:20][WARN][177047185700] request #1 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:20][WARN][177047185700] request #1 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:20][WARN][177047185700] request #1 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:20][WARN][177047185700] request #1 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:20][WARN][177047185700] request #1 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:20][WARN][177047185700] request #1 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:23][WARN][177047185700] request #2 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:23][WARN][177047185700] request #2 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:23][WARN][177047185700] request #2 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:23][WARN][177047185700] request #2 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:23][WARN][177047185700] request #2 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:23][WARN][177047185700] request #2 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:23][WARN][177047185700] request #2 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:23][WARN][177047185700] request #2 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:23][WARN][177047185700] request #2 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:23][WARN][177047185700] request #2 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:26][WARN][177047185700] request #3 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:26][WARN][177047185700] request #3 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:26][WARN][177047185700] request #3 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:26][WARN][177047185700] request #3 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:26][WARN][177047185700] request #3 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:26][WARN][177047185700] request #3 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:26][WARN][177047185700] request #3 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:29][WARN][177047185700] request #4 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:29][WARN][177047185700] request #4 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:29][WARN][177047185700] request #4 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:29][WARN][177047185700] request #4 failed: http request error: Get "https://da.test/api": context deadline exceeded
+[2026-02-07 18:44:29][WARN][177047185700] request #4 failed: http request error: Get "https://da.test/api": context deadline exceeded
+Summary:
+  Total:	9.0180 secs
+  Slowest:	2.7140 secs
+  Fastest:	2.1830 secs
+  Average:	0.5070 secs
+  Requests/sec:	4.00
+  Total data:	13.902 MB
+  Size/request:	373780 bytes
+
+Status code distribution:
+  [500]	8 responses
+
+Latency distribution:
+  10% in 2.3870 secs
+  25% in 0.0000 secs
+  50% in 0.0000 secs
+  75% in 0.0000 secs
+  90% in 0.0000 secs
+  95% in 0.0000 secs
+  99% in 0.0000 secs
+
+Error distribution:
+  [31 times] http request error: Get "https://da.test/api": context deadline exceeded
