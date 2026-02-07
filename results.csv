@@ -1,0 +1,21 @@
+[http1][GET] running 10 connections for 10 secs @ http://127.0.0.1/api/test
+Summary:
+  Total:	10.2950 secs
+  Slowest:	0.7080 secs
+  Fastest:	0.1600 secs
+  Average:	0.4010 secs
+  Requests/sec:	24.00
+  Total data:	495.430 MB
+  Size/request:	2045261 bytes
+
+Status code distribution:
+  [404]	254 responses
+
+Latency distribution:
+  10% in 0.2370 secs
+  25% in 0.2880 secs
+  50% in 0.4380 secs
+  75% in 0.4980 secs
+  90% in 0.5460 secs
+  95% in 0.5830 secs
+  99% in 0.6220 secs
